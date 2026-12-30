@@ -1,20 +1,19 @@
 # Christian Zielinski
 
-I lead IT infrastructure at KV Nordrhein. Before that, I led an international team of IT architects. My work in financial services, energy and healthcare has shaped my focus: **reducing IT complexity in regulated environments**.
+I lead IT infrastructure at KV Nordrhein in Germany. My teams run the servers, databases and networks in the data centre. We’re also building services in a sovereign cloud. One of the decisions I’m working on is where we can use the same identity and access management for both.
 
-When two teams need the same thing, I want to know why they run different platforms. Sometimes there is a good reason. Often the teams just made the same decision years apart. I work on consolidating those platforms, agreeing on one standard process for recurring work and making it clear who owns each service.
+I’ve spent most of my career in highly regulated sectors, including banking, insurance and energy. A recurring problem is that two teams can each choose a perfectly sensible tool and leave the organisation supporting two platforms for much the same job. I’m interested in which one we can retire, what we’d lose and who will run the remaining service.
 
-## Two examples you can use
+## Working notes
 
-| A question I keep coming back to | Start here |
-| --- | --- |
-| Do we really need three monitoring platforms? | [A consolidation decision](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) with a reason to keep two, a plan to retire one and a test for revisiting the exception. |
-| Who decides, and who responds when something breaks? | [A service ownership map](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) for a shared workplace platform, with a blank worksheet. |
+[Three monitoring platforms. How many should we keep?](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) In this example I’d keep two. One has to keep alerting even if the connection to the shared service goes down.
 
-The full collections cover [architecture decisions](https://github.com/czielinski/architecture-governance-notes) and [infrastructure operating models](https://github.com/czielinski/infrastructure-operating-model-notes). I also keep [notes on testing AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes). The examples are illustrative, not descriptions of an employer’s internal processes.
+[Who owns a shared service?](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) A database restore is a good test. Somebody has to restore the data, and somebody has to check that the application works again. The worksheet covers a shared database and a collaboration service.
 
-## Code and research
+I keep the other examples in [architecture governance](https://github.com/czielinski/architecture-governance-notes) and [infrastructure operations](https://github.com/czielinski/infrastructure-operating-model-notes). My [notes on AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes) look at how to measure the time spent checking a model’s work. These are illustrative cases, not records of how a particular employer runs its systems.
 
-I started out in computational physics. [portfolioopt](https://github.com/czielinski/portfolioopt) is my Python library for portfolio optimization. For a more visual side of my work, [my project collection](https://czielinski.de/projects/) includes interactive physics simulations and browser experiments.
+## Code and physics
+
+I have a PhD in physics and still like writing simulations. You can try some of them in [your browser](https://czielinski.de/projects/). I also wrote [portfolioopt](https://github.com/czielinski/portfolioopt), a Python library for portfolio optimisation.
 
 [Website](https://czielinski.de/) · [LinkedIn](https://www.linkedin.com/in/czielinski/) · [arXiv](https://arxiv.org/a/zielinski_c_1.html) · [ORCID](https://orcid.org/0000-0002-9219-3238)
