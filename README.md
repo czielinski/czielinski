@@ -1,25 +1,20 @@
 # Christian Zielinski
 
-I lead IT Infrastructure at KV Nordrhein. My work connects investment decisions, architecture and the responsibilities needed to operate technology reliably. A major focus is the modern workplace: Microsoft 365, managed endpoints and secure collaboration for employees. I also drive sovereign cloud foundations and operating models.
+I lead IT infrastructure at KV Nordrhein. Before that, I led an international team of IT architects. My work in financial services, energy and healthcare has shaped my focus: **reducing IT complexity in regulated environments**.
 
-Previously, I led technical architecture at ERGO and worked on architecture and cloud platforms at Uniper and d-fine. I hold a PhD in physics from Nanyang Technological University, Singapore.
+When two teams need the same thing, I want to know why they run different platforms. Sometimes there is a good reason. Often the teams just made the same decision years apart. I work on consolidating those platforms, agreeing on one standard process for recurring work and making it clear who owns each service.
 
-## Practical notes and templates
+## Two examples you can use
 
-- [Architecture governance](https://github.com/czielinski/architecture-governance-notes): decision records, shared standards and escalation questions.
-- [Infrastructure operating models](https://github.com/czielinski/infrastructure-operating-model-notes): service ownership, operational readiness and sourcing responsibilities.
-- [AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes): questions and evaluation templates for bounded operational use cases.
+| A question I keep coming back to | Start here |
+| --- | --- |
+| Do we really need three monitoring platforms? | [A consolidation decision](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) with a reason to keep two, a plan to retire one and a test for revisiting the exception. |
+| Who decides, and who responds when something breaks? | [A service ownership map](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) for a shared workplace platform, with a blank worksheet. |
 
-## Selected technical projects
+The full collections cover [architecture decisions](https://github.com/czielinski/architecture-governance-notes) and [infrastructure operating models](https://github.com/czielinski/infrastructure-operating-model-notes). I also keep [notes on testing AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes). The examples are illustrative, not descriptions of an employer’s internal processes.
 
-- [portfolioopt](https://github.com/czielinski/portfolioopt): portfolio optimisation code.
-- [secmultipartycomp](https://github.com/czielinski/secmultipartycomp): material on secure multiparty computation.
-- [hanzifreq](https://github.com/czielinski/hanzifreq): a project on Chinese character frequencies.
+## Code and research
 
-These projects reflect different periods of my work and interests. Check each repository for its scope, dependencies and maintenance status before using it.
+I started out in computational physics. [portfolioopt](https://github.com/czielinski/portfolioopt) is my Python library for portfolio optimization. For a more visual side of my work, [my project collection](https://czielinski.de/projects/) includes interactive physics simulations and browser experiments.
 
-## Elsewhere
-
-[Website](https://czielinski.de/) · [LinkedIn](https://www.linkedin.com/in/czielinski) · [Research on arXiv](https://arxiv.org/a/zielinski_c_1.html) · [ORCID](https://orcid.org/0000-0002-9219-3238)
-
-The notes and templates here are personal contributions. They do not describe or reproduce my employers’ internal processes.
+[Website](https://czielinski.de/) · [LinkedIn](https://www.linkedin.com/in/czielinski/) · [arXiv](https://arxiv.org/a/zielinski_c_1.html) · [ORCID](https://orcid.org/0000-0002-9219-3238)
