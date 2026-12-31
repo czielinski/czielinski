@@ -1,16 +1,16 @@
 # Christian Zielinski
 
-I lead IT infrastructure at KV Nordrhein in Germany. My teams run the servers, databases and networks in the data centre. We’re also building services in a sovereign cloud. One of the decisions I’m working on is where we can use the same identity and access management for both.
+I’m Head of IT Infrastructure at KV Nordrhein. Before moving into healthcare, I led an international team of IT architects in insurance. These days I’m responsible for the investment decisions and the long-term cost of operating the systems we choose.
 
-I’ve spent most of my career in highly regulated sectors, including banking, insurance and energy. A recurring problem is that two teams can each choose a perfectly sensible tool and leave the organisation supporting two platforms for much the same job. I’m interested in which one we can retire, what we’d lose and who will run the remaining service.
+Most of my work has been in highly regulated sectors. I’m particularly interested in the cost of running several platforms for the same purpose. In an architecture review, two tools can look interchangeable. Ask what happens when the connection to a remote site fails, and you may get a very different answer.
 
-## Working notes
+## Decisions from infrastructure operations
 
-[Three monitoring platforms. How many should we keep?](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) In this example I’d keep two. One has to keep alerting even if the connection to the shared service goes down.
+[Three monitoring platforms. How many should we keep?](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) In this example I’d retire one platform. An isolated site needs its own monitoring so that alerts still reach the local team during a network outage. Both remaining platforms can use the same incident process.
 
-[Who owns a shared service?](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) A database restore is a good test. Somebody has to restore the data, and somebody has to check that the application works again. The worksheet covers a shared database and a collaboration service.
+[Who owns a shared service?](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) A provider has restored a database, but the application still can’t save a transaction. The worksheet sets out who can declare the service restored and what evidence they need.
 
-I keep the other examples in [architecture governance](https://github.com/czielinski/architecture-governance-notes) and [infrastructure operations](https://github.com/czielinski/infrastructure-operating-model-notes). My [notes on AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes) look at how to measure the time spent checking a model’s work. These are illustrative cases, not records of how a particular employer runs its systems.
+I’ve collected the decision records in [architecture governance](https://github.com/czielinski/architecture-governance-notes) and the handover templates in [infrastructure operations](https://github.com/czielinski/infrastructure-operating-model-notes). The cases are fictional. My [notes on AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes) look at the time it takes to check a model’s work.
 
 ## Code and physics
 
