@@ -1,16 +1,16 @@
 # Christian Zielinski
 
-I’m Head of IT Infrastructure at KV Nordrhein. Before moving into healthcare, I led an international team of IT architects in insurance. These days I’m responsible for the investment decisions and the long-term cost of operating the systems we choose.
+I lead IT infrastructure at KV Nordrhein. Before moving into healthcare, I led an international team of IT architects in insurance.
 
-Most of my work has been in highly regulated sectors. I’m particularly interested in the cost of running several platforms for the same purpose. In an architecture review, two tools can look interchangeable. Ask what happens when the connection to a remote site fails, and you may get a very different answer.
+I write about reducing IT complexity in highly regulated organisations. My background in architecture and operations shapes how I assess an investment. I look at what it will cost to run the service long after the project ends and how easily we can adapt it when requirements change.
 
-## Decisions from infrastructure operations
+## Notes and working templates
 
-[Three monitoring platforms. How many should we keep?](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) In this example I’d retire one platform. An isolated site needs its own monitoring so that alerts still reach the local team during a network outage. Both remaining platforms can use the same incident process.
+- [Architecture and investment decisions](https://github.com/czielinski/architecture-governance-notes). A template for comparing options, with examples of [platform consolidation](https://github.com/czielinski/architecture-governance-notes/blob/main/platform-consolidation.md) and [renewing or replacing a service platform](https://github.com/czielinski/architecture-governance-notes/blob/main/example-decision.md).
+- [Running shared infrastructure](https://github.com/czielinski/infrastructure-operating-model-notes). Worksheets for [agreeing who owns a service](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) and [checking whether it’s ready for operations](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/service-readiness.md).
+- [AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes). A [trial plan](https://github.com/czielinski/ai-in-it-operations-notes/blob/main/templates/ai-evaluation.md) for comparing a proposed use of AI with the current process, including the time people spend checking the results.
 
-[Who owns a shared service?](https://github.com/czielinski/infrastructure-operating-model-notes/blob/main/templates/ownership-map.md) A provider has restored a database, but the application still can’t save a transaction. The worksheet sets out who can declare the service restored and what evidence they need.
-
-I’ve collected the decision records in [architecture governance](https://github.com/czielinski/architecture-governance-notes) and the handover templates in [infrastructure operations](https://github.com/czielinski/infrastructure-operating-model-notes). The cases are fictional. My [notes on AI in IT operations](https://github.com/czielinski/ai-in-it-operations-notes) look at the time it takes to check a model’s work.
+The cases are fictional. You can adapt the templates to your own organisation.
 
 ## Code and physics
 
